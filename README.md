@@ -1,6 +1,9 @@
-# VUPRS FPGA IP Cores
+# BeamEdge FPGA IP Cores
 
-This repository contains the AXI-Stream IP cores used by the VUPRS under-vehicle acoustic beamforming system. The cores cover the signal chain from ADC acquisition and circular buffering to beamforming pre-delay and FIR filtering, and are packaged as Vivado IP cores for integration into the system block design.
+This repository contains the AXI-Stream IP cores used by the BeamEdge acoustic beamforming and recognition platform. The cores cover the signal chain from ADC acquisition and circular buffering to beamforming pre-delay and FIR filtering, and are packaged as Vivado IP cores for integration into the system block design.
+
+> [!NOTE]
+> Internal RTL module and Vivado IP names are kept unchanged so existing Vivado block designs continue to resolve their project links.
 
 ## IP Cores
 
